@@ -6,6 +6,8 @@ A high school engineering project (2023–2024): a freezer drawer that thaws foo
 | --- | --- |
 | ![Prototype, closed](images/prototype-closed.jpg) | ![Prototype, open](images/prototype-open.jpg) |
 
+The RF hardware is off the shelf. My part was the concept, the experiments, the data analysis and the report.
+
 ## Design
 
 1. The user picks a compartment and a time on the device or in the app concept.
